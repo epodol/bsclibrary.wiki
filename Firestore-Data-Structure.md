@@ -12,7 +12,6 @@
     * #### `language` _string_
     * #### `grades` _array_ of _number_
     * #### `pageCount` _number_
-    * #### `printType` _string_
     * #### `publisher` _string_
     * #### `title` _string_
     * #### `titleQuery` _array_ of _string_
@@ -43,7 +42,6 @@
     * #### `language` _string_
     * #### `grades` _array_ of _number_
     * #### `pageCount` _number_
-    * #### `printType` _string_
     * #### `publisher` _string_
     * #### `title` _string_
     * #### `titleQuery` _array_ of _string_
