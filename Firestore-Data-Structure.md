@@ -4,10 +4,6 @@
     * #### `authors` _array_ of _string_
     * #### `authorsQuery` _array_ of _string_
     * #### `description` _string_
-    * #### `dimensions` _map_
-      * #### `height` _string_
-      * #### `thickness` _string_
-      * #### `width` _string_
     * #### `genres` _array_ of _string_
     * #### `genresQuery` _array_ of _string_
     * #### `image` _string_
