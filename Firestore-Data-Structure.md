@@ -13,6 +13,7 @@
     * #### `grades` _array_ of _number_
     * #### `pageCount` _number_
     * #### `publisher` _string_
+    * #### `subtitle` _string_
     * #### `title` _string_
     * #### `titleQuery` _array_ of _string_
   * #### `copies` _array_ of _map_
@@ -43,6 +44,7 @@
     * #### `grades` _array_ of _number_
     * #### `pageCount` _number_
     * #### `publisher` _string_
+    * #### `subtitle` _string_
     * #### `title` _string_
     * #### `titleQuery` _array_ of _string_
   * #### `copies` _array_ of _map_
