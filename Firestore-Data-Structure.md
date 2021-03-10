@@ -12,7 +12,6 @@
     * #### `language` _string_
     * #### `grades` _array_ of _number_
     * #### `pageCount` _number_
-    * #### `printedPageCount` _number_
     * #### `printType` _string_
     * #### `publishedDate` _string_
     * #### `publisher` _string_
@@ -37,10 +36,6 @@
     * #### `authors` _array_ of _string_
     * #### `authorsQuery` _array_ of _string_
     * #### `description` _string_
-    * #### `dimensions` _map_
-      * #### `height` _string_
-      * #### `thickness` _string_
-      * #### `width` _string_
     * #### `genres` _array_ of _string_
     * #### `genresQuery` _array_ of _string_
     * #### `image` _string_
@@ -49,7 +44,6 @@
     * #### `language` _string_
     * #### `grades` _array_ of _number_
     * #### `pageCount` _number_
-    * #### `printedPageCount` _number_
     * #### `printType` _string_
     * #### `publishedDate` _string_
     * #### `publisher` _string_
