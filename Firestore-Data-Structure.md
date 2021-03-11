@@ -9,7 +9,21 @@
     * #### `image` _string_
     * #### `isbn10` _string_
     * #### `isbn13` _string_
-    * #### `grades` _array_ of _number_
+    * #### `grades` _map_
+        * #### `<0` _boolean_
+        * #### `1` _boolean_
+        * #### `2` _boolean_
+        * #### `3` _boolean_
+        * #### `4` _boolean_
+        * #### `5` _boolean_
+        * #### `6` _boolean_
+        * #### `7` _boolean_
+        * #### `8` _boolean_
+        * #### `9` _boolean_
+        * #### `10` _boolean_
+        * #### `11` _boolean_
+        * #### `12` _boolean_
+        * #### `>12` _boolean_
     * #### `subtitle` _string_
     * #### `title` _string_
     * #### `titleQuery` _array_ of _string_
@@ -37,7 +51,21 @@
     * #### `image` _string_
     * #### `isbn10` _string_
     * #### `isbn13` _string_
-    * #### `grades` _array_ of _number_
+    * #### `grades` _map_
+        * #### `<0` _boolean_
+        * #### `1` _boolean_
+        * #### `2` _boolean_
+        * #### `3` _boolean_
+        * #### `4` _boolean_
+        * #### `5` _boolean_
+        * #### `6` _boolean_
+        * #### `7` _boolean_
+        * #### `8` _boolean_
+        * #### `9` _boolean_
+        * #### `10` _boolean_
+        * #### `11` _boolean_
+        * #### `12` _boolean_
+        * #### `>12` _boolean_
     * #### `subtitle` _string_
     * #### `title` _string_
     * #### `titleQuery` _array_ of _string_
