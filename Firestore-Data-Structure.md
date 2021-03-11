@@ -10,7 +10,7 @@
     * #### `isbn10` _string_
     * #### `isbn13` _string_
     * #### `grades` _map_
-        * #### `<0` _boolean_
+        * #### `0` _boolean_
         * #### `1` _boolean_
         * #### `2` _boolean_
         * #### `3` _boolean_
@@ -23,7 +23,7 @@
         * #### `10` _boolean_
         * #### `11` _boolean_
         * #### `12` _boolean_
-        * #### `>12` _boolean_
+        * #### `13` _boolean_
     * #### `subtitle` _string_
     * #### `title` _string_
     * #### `titleQuery` _array_ of _string_
