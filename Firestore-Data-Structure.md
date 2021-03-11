@@ -10,20 +10,20 @@
     * #### `isbn10` _string_
     * #### `isbn13` _string_
     * #### `grades` _map_
-        * #### `0` _boolean_
-        * #### `1` _boolean_
-        * #### `2` _boolean_
-        * #### `3` _boolean_
-        * #### `4` _boolean_
-        * #### `5` _boolean_
-        * #### `6` _boolean_
-        * #### `7` _boolean_
-        * #### `8` _boolean_
-        * #### `9` _boolean_
-        * #### `10` _boolean_
-        * #### `11` _boolean_
-        * #### `12` _boolean_
-        * #### `13` _boolean_
+        * #### `grade0` _boolean_
+        * #### `grade1` _boolean_
+        * #### `grade2` _boolean_
+        * #### `grade3` _boolean_
+        * #### `grade4` _boolean_
+        * #### `grade5` _boolean_
+        * #### `grade6` _boolean_
+        * #### `grade7` _boolean_
+        * #### `grade8` _boolean_
+        * #### `grade9` _boolean_
+        * #### `grade10` _boolean_
+        * #### `grade11` _boolean_
+        * #### `grade12` _boolean_
+        * #### `grade13` _boolean_
     * #### `subtitle` _string_
     * #### `title` _string_
     * #### `titleQuery` _array_ of _string_
