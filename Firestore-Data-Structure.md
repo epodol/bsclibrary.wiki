@@ -9,10 +9,7 @@
     * #### `image` _string_
     * #### `isbn10` _string_
     * #### `isbn13` _string_
-    * #### `language` _string_
     * #### `grades` _array_ of _number_
-    * #### `pageCount` _number_
-    * #### `publisher` _string_
     * #### `subtitle` _string_
     * #### `title` _string_
     * #### `titleQuery` _array_ of _string_
@@ -40,10 +37,7 @@
     * #### `image` _string_
     * #### `isbn10` _string_
     * #### `isbn13` _string_
-    * #### `language` _string_
     * #### `grades` _array_ of _number_
-    * #### `pageCount` _number_
-    * #### `publisher` _string_
     * #### `subtitle` _string_
     * #### `title` _string_
     * #### `titleQuery` _array_ of _string_
