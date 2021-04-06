@@ -1,5 +1,7 @@
 # General Information
 
+### [Add a New Book](Adding-a-New-Book)
+
 ### [Quick Start for Students](Quick-Start-for-Students)
 
  [Student FAQ](Student-FAQ)
@@ -9,7 +11,6 @@
  [Librarian FAQ](Librarian-FAQ)
 
  [Admin FAQ](Admin-FAQ)
-
 # Developers
 
 ## Developer Instructions
