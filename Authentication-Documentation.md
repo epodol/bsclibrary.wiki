@@ -1,4 +1,13 @@
 # Users
+## Permissions
+* VIEW_BOOKS
+* CHECKOUT_BOOKS
+* VIEW_ACCOUNT
+* CHECK_IN
+* CHECK_OUT
+* EDIT_BOOKS
+* MANAGE_CHECKOUTS
+* MANAGE_USERS
 ## Roles
 * `1000` Administrator
   * Full access
